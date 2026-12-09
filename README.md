@@ -21,8 +21,8 @@ This repository contains all 11 practicals performed till now
 
 | Field | Details |
 | :--- | :--- |
-| **👤 Name** | **Pushpraj Mithilesh Singh** |
-| **🆔 Roll No.** | **46** |
+| **👤 Name** | **Pritam Nimbalkar** |
+| **🆔 Roll No.** | **68** |
 | **🏫 Institution** | School of Artificial Intelligence, MIT-ADT University (Rajbaug, Loni-Kalbhor, Pune) |
 | **📚 Course** | FY B.Tech — Artificial Intelligence & Machine Learning |
 
